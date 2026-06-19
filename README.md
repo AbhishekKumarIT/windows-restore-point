@@ -1,4 +1,28 @@
 # windows-restore-point
+{ point to rembember ✅ Another physical disk is better (external HDD/SSD, USB, network drive, cloud)
+⚠️ Same disk but different partition is not fully safe
+
+Example:
+
+Good:
+
+Disk 1 (C:) Windows
+Disk 2 (D:) Backup
+
+Less safe:
+
+Disk 1
+ ├─ C: Windows
+ └─ D: Backup
+
+If the whole disk fails, both C and D can be lost.
+
+For System Restore Point:
+
+It uses the same Windows drive (usually C:)
+You don't need another disk
+It is only for system recovery, not file backup.}
+
 
 Method 1: Open File Explorer from Windows Setup
 Boot from Windows USB.
